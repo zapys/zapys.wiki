@@ -18,8 +18,6 @@ simplicity of implementation
 **pros**:
 possible to implement email vs. username registration
 
-simplicity of implementation
-
 **cons**:
 less manual work
 ***
