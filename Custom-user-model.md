@@ -3,8 +3,7 @@ There are different ways how to implement custom user model.
 
 1. Extending default (via Proxy model or by adding OneToOneField) [user model](https://docs.djangoproject.com/en/4.1/topics/auth/customizing/#extending-the-existing-user-model)
 
-**pros**:
-
+**pros**: 
 simplicity of implementation
 
 **cons**:
