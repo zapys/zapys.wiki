@@ -15,6 +15,19 @@ simplicity of implementation
 
 2. Custom user model inherits from [AbstractUser](https://docs.djangoproject.com/en/4.1/topics/auth/customizing/#substituting-a-custom-user-model)
 
+**pros**:
+possible to implement email vs. username registration
+
+simplicity of implementation
+
+**cons**:
+less manual work
 ***
 
 3. Custom user model inherits from [AbstractBaseUser](https://docs.djangoproject.com/en/4.1/topics/auth/customizing/#specifying-a-custom-user-model)
+**pros**:
+
+possible to implement email vs. username registration
+
+**cons**:
+lots of manual work
